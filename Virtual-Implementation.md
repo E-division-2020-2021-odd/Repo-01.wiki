@@ -35,7 +35,7 @@
  
 
 ### 
- 
+ ![conveyor circuit](https://github.com/E-division-2020-2021-odd/Repo-01/blob/main/conveyer%20circuit.png?raw=true)
  
  
  
